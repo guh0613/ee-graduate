@@ -1,0 +1,47 @@
+{
+  "sim_cfg": {
+    "day_minutes": 1440,
+    "time_step_min": 60,
+    "n_buses": 33,
+    "soc_threshold": 0.2,
+    "dispatch_radius_km": 5.0,
+    "target_soc": 0.8,
+    "reserve_soc": 0.05,
+    "work_stay_mean_h": 8.0,
+    "work_stay_std_h": 1.0,
+    "other_stay_mean_h": 1.0,
+    "other_stay_std_h": 0.5
+  },
+  "hc_cfg": {
+    "n_mc": 10,
+    "confidence": 0.95,
+    "n_min": 0,
+    "n_max": 800,
+    "traffic_rows": 5,
+    "traffic_cols": 5,
+    "ext_grid_vm_pu": 1.04,
+    "initial_soc_range": [
+      0.1,
+      0.9
+    ]
+  },
+  "limits": {
+    "v_min_pu": 0.95,
+    "v_max_pu": 1.05,
+    "max_line_loading_percent": 100.0
+  },
+  "baseline": {
+    "policy": "baseline",
+    "capacity_evs": 174,
+    "success_rate_at_capacity": 1.0,
+    "worst_min_vm_pu": 0.9501285809631216,
+    "worst_max_line_loading_percent": 0.00020934878380176087
+  },
+  "dispatchable": {
+    "policy": "dispatchable",
+    "capacity_evs": 221,
+    "success_rate_at_capacity": 1.0,
+    "worst_min_vm_pu": 0.9500813838626994,
+    "worst_max_line_loading_percent": 0.0002110222048892456
+  }
+}

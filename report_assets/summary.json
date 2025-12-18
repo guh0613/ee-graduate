@@ -1,0 +1,116 @@
+{
+  "week1": {
+    "traffic_nodes": 25,
+    "traffic_edges": 40,
+    "mapping_matrix_shape": [
+      25,
+      33
+    ],
+    "figures": [
+      "report_assets/week1_traffic_network_mapping.png",
+      "report_assets/week1_road_power_mapping_matrix.png"
+    ]
+  },
+  "week2": {
+    "baseline": {
+      "policy": "baseline",
+      "n_evs": 200,
+      "total_energy_kwh": 1166.9163538233745,
+      "peak_bus_step_kw": 35.0,
+      "total_load_curve_kw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.116666666666667,
+        59.50000000000001,
+        116.2,
+        154.81666666666666,
+        168.0,
+        158.661810270864,
+        107.02620382053878,
+        50.624792201874115,
+        17.869487504747894,
+        14.772941312408218,
+        36.983333333333334,
+        54.83333333333333,
+        65.68333333333334,
+        68.3873375714839,
+        47.85976643164443,
+        26.058968072956077,
+        10.501374718398873,
+        2.020338585124837
+      ]
+    },
+    "dispatchable": {
+      "policy": "dispatchable",
+      "n_evs": 200,
+      "total_energy_kwh": 1169.459832084244,
+      "peak_bus_step_kw": 21.0,
+      "total_load_curve_kw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.116666666666667,
+        58.56666666666667,
+        115.26666666666665,
+        153.88333333333335,
+        168.0,
+        158.661810270864,
+        108.26058117259053,
+        52.82229890779335,
+        19.156444026487016,
+        14.968593486321257,
+        36.983333333333334,
+        54.83333333333333,
+        65.68333333333334,
+        68.3873375714839,
+        48.28875193889082,
+        26.058968072956077,
+        10.501374718398873,
+        2.020338585124837
+      ]
+    }
+  },
+  "week3": {
+    "baseline": {
+      "policy": "baseline",
+      "capacity_evs": 174,
+      "success_rate_at_capacity": 1.0,
+      "worst_min_vm_pu": 0.9501285809631216,
+      "worst_max_line_loading_percent": 0.00020934878380176087
+    },
+    "dispatchable": {
+      "policy": "dispatchable",
+      "capacity_evs": 221,
+      "success_rate_at_capacity": 1.0,
+      "worst_min_vm_pu": 0.9500813838626994,
+      "worst_max_line_loading_percent": 0.0002110222048892456
+    }
+  },
+  "figures": [
+    "report_assets/week1_road_power_mapping_matrix.png",
+    "report_assets/week1_traffic_network_mapping.png",
+    "report_assets/week2_heatmap_baseline.png",
+    "report_assets/week2_heatmap_dispatchable.png",
+    "report_assets/week2_total_load_curve.png",
+    "report_assets/week3_capacity_compare.png",
+    "report_assets/week3_min_voltage_curve.png"
+  ],
+  "data_files": [
+    "report_assets/summary.json",
+    "report_assets/week2_p_ev_baseline.npy",
+    "report_assets/week2_p_ev_dispatchable.npy",
+    "report_assets/week3_hosting_capacity_summary.json",
+    "report_assets/week3_voltage_history.json"
+  ],
+  "meta": {
+    "seed": 0,
+    "time_step_min": 60
+  }
+}
